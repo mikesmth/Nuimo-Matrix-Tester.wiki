@@ -1,3 +1,3 @@
 Welcome to the Nuimo-Matrix-Tester wiki!
-![](http://mybesttools.net/github/NuimoTester.png)
+![nuimotester](http://mybesttools.net/github/NuimoTester.png)
 
